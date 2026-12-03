@@ -1,0 +1,43 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace "com.mysanbatiment.mysanai"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.mysanbatiment.mysanai"
+        // minSdk 26 = Android 8.0 Oreo (couvre Android 8, 9, 10, 11, 12, 13, 14, 15, 16)
+        minSdk 26
+        targetSdk 35
+        versionCode 3
+        versionName "2.2.0"
+        multiDexEnabled true
+        buildConfigField "String", "MYSAN_API_BASE_URL", "\"https://ais-pre-p4yc52ewdbrw2oznp6ssxk-1026702160256.europe-west2.run.app\""
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.core:core-ktx:1.15.0'
+    implementation 'androidx.webkit:webkit:1.12.1'
+}

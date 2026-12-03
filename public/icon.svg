@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#0044A0"/>
+  <!-- Architectural interlocking EM monogram matching ENTREPRISE MYSAN BATIMENT logo -->
+  <path d="M24 98V42L66 16V98H53V36L37 46V59L51 50V63L37 72V86H51V98H24Z" fill="#FFA100"/>
+  <path d="M72 98V42L104 24V98H89V86H93V43L83 49V98H72Z" fill="#FFA100"/>
+  <path d="M53 68L83 49V62L53 81V68Z" fill="#FFA100"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "MYSAN AI",
+  "description": "Assistant intelligent universel d'ENTREPRISE MYSAN BÂTIMENT (DG Cheikhouna Tall) : chat IA, recherche Web avec sources, analyse d'images et PDF/DOCX/TXT, voix, code, maths et traduction multilingue (FR/WO/EN/AR).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

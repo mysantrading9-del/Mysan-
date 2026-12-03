@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#0B4F9C</item>
+        <item name="colorPrimaryDark">#093E7B</item>
+        <item name="colorAccent">#F97316</item>
+        <item name="android:statusBarColor">#0B4F9C</item>
+    </style>
+</resources>
